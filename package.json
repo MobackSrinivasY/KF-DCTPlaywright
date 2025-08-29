@@ -1,0 +1,23 @@
+{
+  "name": "kf-dct",
+  "version": "1.0.0",
+  "description": "This project contains Playwright automation scripts for Korn Ferry DCT application.",
+  "main": "index.js",
+  "scripts": {
+    "allure:report": "allure generate --single-file allure-results --clean && allure open allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "playwright": "^1.55.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.3.0",
+    "allure-commandline": "^2.34.1",
+    "allure-playwright": "^3.3.3",
+    "rimraf": "^6.0.1"
+  }
+}
